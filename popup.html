@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Privacy Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Privacy Manager</h2>
+
+        <div class="card">
+            <p>Blocked Trackers: <span id="trackers">0</span></p>
+            <p>Cookies Found: <span id="cookies">0</span></p>
+            <p>Fingerprint Risk: <span id="fingerprint">Low</span></p>
+            <p>Privacy Grade: <span id="grade">N/A</span></p>
+        </div>
+
+        <button id="viewTrackers">View Trackers</button>
+        <button id="manageCookies">Manage Cookies</button>
+        <button id="analyzePolicy">Analyze Privacy Policy</button>
+        <button id="generateGDPR">Generate GDPR Request</button>
+
+        <div id="result"></div>
+    </div>
+
+<script src="db.js"></script>
+<script src="popup.js"></script>
+<script src="cookieManager.js"></script>
+<script src="gdprGenerator.js"></script>
+
+</body>
+</html>
